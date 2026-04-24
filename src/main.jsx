@@ -9,3 +9,13 @@ createRoot(document.getElementById('root')).render(
     <App />
   </BrowserRouter>
 )
+
+
+//* imagining how BrowserRouter was built...
+// function BrowserRouter(props) {
+   // props.children = App
+
+   // .. implementing a bunch of complex routing functionalities...
+
+//   return props.children // <App />
+// }
